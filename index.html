@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WELCOME TO AKBAR GANTENG</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Spray+Paint&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,Arial,sans-serif}
+body{background:#0a0a0a;color:#fff;text-align:center;transition:.3s}
+body.terang{background:#f4f8ff;color:#111}
+header{padding:35px 20px 25px;background:linear-gradient(180deg,#1a1a1a,#0a0a0a)}
+body.terang header{background:linear-gradient(180deg,#fff,#dbeafe)}
+header img.logo{width:110px;height:110px;object-fit:cover;border-radius:50%;border:4px solid #fff;box-shadow:0 0 25px rgba(255,255,255,.35)}
+.grafiti{font-family:'Rubik Spray Paint',cursive;font-size:34px;line-height:1.25;margin:20px 0 10px;color:#fff;text-shadow:3px 3px 0 #e11d48,-2px -2px 0 #2563eb}
+body.terang .grafiti{color:#111}
+.sub{color:#bbb;font-weight:800;letter-spacing:4px}
+body.terang .sub{color:#555}
+.container{max-width:600px;margin:auto;padding:10px 20px 30px}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;text-decoration:none;color:#fff;font-weight:800;padding:16px;border-radius:14px;margin:12px 0;font-size:17px;border:0;width:100%;cursor:pointer}
+.btn img{width:28px;height:28px}
+.wa{background:#25d366}
+.saluran{background:#128c7e}
+.grup{background:#075e54;border:2px solid #25d366}
+.ig{background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5)}
+.tiktok{background:#000;border:2px solid #fff;box-shadow:3px 3px 0 #fe2c55,-3px -3px 0 #25f4ee}
+.mode{background:#2563eb}
+.aiBtn{background:linear-gradient(90deg,#7c3aed,#2563eb,#06b6d4)}
+.sholatBox{background:#151515;border:2px solid #2563eb;border-radius:16px;padding:16px 12px;margin:18px 0}
+body.terang .sholatBox{background:#fff}
+.sholatBox h2{font-size:20px;margin-bottom:4px}
+.sholatBox small{color:#999}
+#sholatBerikutnya{background:#2563eb;color:#fff;font-weight:800;border-radius:12px;padding:10px;margin:12px 0}
+.jadwal{display:grid;grid-template-columns:repeat(5,1fr);gap:7px}
+.waktu{background:#222;border:1px solid #2563eb;border-radius:12px;padding:10px 2px}
+body.terang .waktu{background:#dbeafe}
+.waktu .nama{font-size:11px;font-weight:800}
+.waktu .jam{font-size:15px;font-weight:800;color:#38bdf8;margin-top:3px}
+.waktu.aktif{background:#2563eb;color:#fff}
+.waktu.aktif .jam{color:#fff}
+#tombolMode{position:fixed;top:14px;right:14px;width:54px;height:54px;border-radius:50%;border:3px solid #38bdf8;background:#000;color:#fff;font-size:25px;z-index:99;cursor:pointer}
+body.terang #tombolMode{background:#fff}
+#ai{display:none;position:fixed;right:14px;bottom:14px;width:340px;max-width:calc(100vw - 28px);background:#111827;color:#fff;border:2px solid #38bdf8;border-radius:18px;padding:14px;text-align:left;z-index:100;box-shadow:0 0 28px rgba(37,99,235,.7)}
+body.terang #ai{background:#fff;color:#111}
+.aiAtas{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.aiAtas img{width:44px;height:44px;object-fit:cover;border-radius:50%;border:2px solid #38bdf8}
+.aiAtas span{display:block;font-size:12px;color:#22c55e}
+#tutupAI{margin-left:auto;background:#e11d48;color:#fff;border:0;width:34px;height:34px;border-radius:50%;font-weight:800}
+.menuAI{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.menuAI button{padding:8px 11px;font-size:12px;background:#1e3a8a;color:#fff;border:1px solid #38bdf8;border-radius:99px;font-weight:800}
+#chat{height:220px;overflow:auto;font-size:14px;margin-bottom:10px}
+.pesan{margin:7px 0;padding:9px 11px;border-radius:12px;max-width:88%;line-height:1.45}
+.bot{background:#2563eb;color:#fff}.bot a{color:#bae6fd;font-weight:800}
+.user{background:#25d366;color:#fff;margin-left:auto}
+.aiInput{display:flex;gap:7px}
+.aiInput input{flex:1;padding:11px;border-radius:99px;border:1px solid #38bdf8;min-width:0}
+.aiInput button{padding:11px 16px;border-radius:99px;border:0;background:#2563eb;color:#fff;font-weight:800}
+footer{padding:25px;color:#777;font-size:14px}
+</style>
+</head>
+<body>
+<button id="tombolMode" onclick="gantiMode()">☀️</button>
+
+<header>
+<img class="logo" src="https://i.postimg.cc/5tqN7cqn/IMG-20261217-WA3948.jpg" alt="Logo AG">
+<div class="grafiti">WELCOME TO AKBAR GANTENG</div>
+<p class="sub">AG</p>
+</header>
+
+<div class="container">
+<a class="btn wa" href="https://wa.me/6285196369148?text=Halo%20AKBAR%20GANTENG,%20saya%20mau%20bertanya">
+<img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp"> Chat WhatsApp
+</a>
+<a class="btn saluran" href="https://whatsapp.com/channel/0029Vb7FGqP2UPB9BOq38W1t">
+<img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp"> Masuk Saluran WhatsApp
+</a>
+<a class="btn grup" href="https://chat.whatsapp.com/EQfwRKmN5EuDKH2Nasjkoo?s=cl&p=a&iam=2">
+<img src="https://cdn.simpleicons.org/whatsapp/white" alt="WhatsApp"> Masuk Grup WhatsApp
+</a>
+<a class="btn ig" href="https://www.instagram.com/_4liakb4r">
+<img src="https://cdn.simpleicons.org/instagram/white" alt="Instagram"> Instagram @_4liakb4r
+</a>
+<a class="btn tiktok" href="https://www.tiktok.com/@_4liakb4rz">
+<img src="https://cdn.simpleicons.org/tiktok/white" alt="TikTok"> TikTok @_4liakb4rz
+</a>
+
+<div class="sholatBox">
+<h2>🕌 JADWAL SHOLAT</h2>
+<small>Wilayah Cirebon, Jawa Barat</small>
+<div id="sholatBerikutnya">Memuat jadwal sholat...</div>
+<div class="jadwal">
+<div class="waktu" id="box-Tahajud"><div class="nama">🌙 Tahajud</div><div class="jam" id="jam-Tahajud">--:--</div></div>
+<div class="waktu" id="box-Dhuhur"><div class="nama">🌤️ Dhuhur</div><div class="jam" id="jam-Dhuhur">--:--</div></div>
+<div class="waktu" id="box-Ashar"><div class="nama">⛅ Ashar</div><div class="jam" id="jam-Ashar">--:--</div></div>
+<div class="waktu" id="box-Magrib"><div class="nama">🌇 Magrib</div><div class="jam" id="jam-Magrib">--:--</div></div>
+<div class="waktu" id="box-Isya"><div class="nama">🌃 Isya</div><div class="jam" id="jam-Isya">--:--</div></div>
+</div>
+</div>
+
+<button class="btn mode" onclick="gantiMode()">☀️ Mode Terang / 🌙 Mode Gelap</button>
+<button class="btn aiBtn" onclick="bukaAI()">🤖 Mode AI</button>
+</div>
+
+<footer>© 2026 AKBAR GANTENG • AG</footer>
+
+<div id="ai">
+<div class="aiAtas">
+<img src="https://i.postimg.cc/5tqN7cqn/IMG-20261217-WA3948.jpg">
+<div><b>AI AKBAR GANTENG</b><span>● Online, siap bantu</span></div>
+<button id="tutupAI" onclick="bukaAI()">✕</button>
+</div>
+<div class="menuAI">
+<button onclick="tampilJadwalAI()">🕌 Jadwal Sholat</button>
+<button onclick="pantun()">😂 Pantun</button>
+<button onclick="gombal()">💘 Gombal</button>
+<button onclick="mulaiCocok()">💞 Cek Kecocokan</button>
+<button onclick="mulaiHoki()">🔮 Cek Nama Hoki</button>
+<button onclick="mulaiTebak()">🔢 Tebak Angka</button>
+<button onclick="mulaiSuit()">✂️ Suit</button>
+</div>
+<div id="chat"><div class="pesan bot">Halo! Gue AI AKBAR GANTENG 🤖<br>Mau nanya apa? Jadwal sholat, Instagram, TikTok, atau WhatsApp?</div></div>
+<div class="aiInput">
+<input id="tanya" placeholder="Ketik di sini..." onkeydown="if(event.key=='Enter')jawabAI()">
+<button onclick="jawabAI()">Kirim</button>
+</div>
+</div>
+
+<script>
+function gantiMode(){
+document.body.classList.toggle("terang");
+document.getElementById("tombolMode").innerHTML=document.body.classList.contains("terang")?"🌙":"☀️";
+localStorage.setItem("modeAG",document.body.classList.contains("terang")?"terang":"gelap");
+}
+if(localStorage.getItem("modeAG")=="terang"){
+document.body.classList.add("terang");
+document.getElementById("tombolMode").innerHTML="🌙";
+}
+function bukaAI(){
+var a=document.getElementById("ai");
+a.style.display=a.style.display=="block"?"none":"block";
+}
+
+var jadwalSholat=[];
+function menitDari(jam){var a=jam.split(":");return parseInt(a[0])*60+parseInt(a[1]);}
+function jamDariMenit(m){m=((m%1440)+1440)%1440;var j=Math.floor(m/60),n=m%60;return (j<10?"0":"")+j+":"+(n<10?"0":"")+n;}
+function sekarangWIB(){return new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Jakarta"}));}
+function tampilSholat(t){
+var subuh=t.Fajr.slice(0,5),dhuhur=t.Dhuhr.slice(0,5),ashar=t.Asr.slice(0,5),magrib=t.Maghrib.slice(0,5),isya=t.Isha.slice(0,5);
+var malam=(menitDari(subuh)+1440)-menitDari(magrib);
+var tahajud=jamDariMenit(menitDari(magrib)+Math.floor(malam*2/3));
+jadwalSholat=[
+{nama:"Tahajud",jam:tahajud,ikon:"🌙"},
+{nama:"Dhuhur",jam:dhuhur,ikon:"🌤️"},
+{nama:"Ashar",jam:ashar,ikon:"⛅"},
+{nama:"Magrib",jam:magrib,ikon:"🌇"},
+{nama:"Isya",jam:isya,ikon:"🌃"}
+];
+for(var i=0;i<jadwalSholat.length;i++)document.getElementById("jam-"+jadwalSholat[i].nama).innerHTML=jadwalSholat[i].jam;
+updateBerikutnya();
+}
+function berikutnyaSholat(){
+var now=sekarangWIB(),sekarang=now.getHours()*60+now.getMinutes();
+var urut=jadwalSholat.slice().sort(function(a,b){return menitDari(a.jam)-menitDari(b.jam);});
+for(var i=0;i<urut.length;i++)if(menitDari(urut[i].jam)>sekarang)return urut[i];
+return urut[0];
+}
+function updateBerikutnya(){
+if(!jadwalSholat.length)return;
+var berikut=berikutnyaSholat(),now=sekarangWIB(),sekarang=now.getHours()*60+now.getMinutes();
+for(var j=0;j<jadwalSholat.length;j++)document.getElementById("box-"+jadwalSholat[j].nama).classList.remove("aktif");
+document.getElementById("box-"+berikut.nama).classList.add("aktif");
+var selisih=menitDari(berikut.jam)-sekarang;if(selisih<=0)selisih+=1440;
+document.getElementById("sholatBerikutnya").innerHTML="🕌 Berikutnya: "+berikut.nama+" jam "+berikut.jam+" WIB<br><small>"+Math.floor(selisih/60)+" jam "+(selisih%60)+" menit lagi</small>";
+}
+fetch("https://api.aladhan.com/v1/timingsByCity?city=Cirebon&country=Indonesia&method=20")
+.then(function(r){return r.json();})
+.then(function(d){tampilSholat(d.data.timings);})
+.catch(function(){tampilSholat({Fajr:"04:15",Dhuhr:"11:45",Asr:"15:05",Maghrib:"18:00",Isha:"19:15"});});
+setInterval(updateBerikutnya,60000);
+
+var mode="",nama1="",angkaRahasia=0,percobaan=0,skorKamu=0,skorAI=0,topik="";
+function bot(t){var c=document.getElementById("chat");c.innerHTML+='<div class="pesan bot">'+t+"</div>";c.scrollTop=c.scrollHeight;}
+function user(t){var c=document.getElementById("chat");c.innerHTML+='<div class="pesan user">'+t+"</div>";c.scrollTop=c.scrollHeight;}
+function acak(a){return a[Math.floor(Math.random()*a.length)];}
+function persenDari(teks){var n=0;for(var i=0;i<teks.length;i++)n+=teks.charCodeAt(i)*(i+3);return n%101;}
+function ada(q,daftar){for(var i=0;i<daftar.length;i++)if(q.indexOf(daftar[i])>=0)return true;return false;}
+function tampilJadwalAI(){
+mode="";topik="sholat";user("🕌 Jadwal Sholat");
+if(!jadwalSholat.length){bot("Jadwalnya lagi dimuat, tunggu sebentar ya 🕌");return;}
+var berikut=berikutnyaSholat(),teks="🕌 <b>Jadwal Sholat Cirebon</b><br><br>";
+for(var i=0;i<jadwalSholat.length;i++)teks+=jadwalSholat[i].ikon+" "+jadwalSholat[i].nama+": <b>"+jadwalSholat[i].jam+" WIB</b>"+(jadwalSholat[i].nama==berikut.nama?" 👈 berikutnya":"")+"<br>";
+bot(teks);
+}
+function jawabSholatSatu(nama){
+topik="sholat";
+if(!jadwalSholat.length){bot("Jadwalnya lagi dimuat 🕌");return;}
+for(var i=0;i<jadwalSholat.length;i++)if(jadwalSholat[i].nama.toLowerCase()==nama){
+bot(jadwalSholat[i].ikon+" <b>"+jadwalSholat[i].nama+"</b> hari ini jam <b>"+jadwalSholat[i].jam+" WIB</b> di Cirebon.");return;
+}
+}
+function pantun(){mode="";topik="pantun";user("😂 Pantun");bot(acak(["Jalan-jalan ke kota Blitar,<br>pulangnya beli pepaya.<br>Kalo kamu lagi lapar,<br>jangan lupa makan ya 😂","Beli bakso di pinggir jalan,<br>makannya sambil ketawa.<br>Daripada mikirin mantan,<br>mending push rank aja 🎮"])+"<br><br>Mau pantun lagi? Bilang <b>lagi</b>");}
+function gombal(){mode="";topik="gombal";user("💘 Gombal");bot(acak(["Kamu tau bedanya kamu sama bintang? Bintang di langit, kamu di hati aku 💘","Kalo senyummu itu wifi, aku mau connect terus tanpa password 😍"])+"<br><br>Mau gombal lagi? Bilang <b>lagi</b>");}
+function mulaiCocok(){mode="cocok1";topik="cocok";user("💞 Cek Kecocokan");bot("Ketik <b>nama pertama</b> dulu ya 👇");}
+function mulaiHoki(){mode="hoki";topik="hoki";user("🔮 Cek Nama Hoki");bot("Ketik <b>nama kamu</b> 🔮");}
+function mulaiTebak(){mode="tebak";topik="tebak";angkaRahasia=Math.floor(Math.random()*100)+1;percobaan=0;user("🔢 Tebak Angka");bot("Angka <b>1 sampai 100</b>, tebak berapa?");}
+function mulaiSuit(){mode="suit";topik="suit";user("✂️ Suit");bot("Ketik: <b>batu</b>, <b>gunting</b>, atau <b>kertas</b><br>Skor — Kamu: "+skorKamu+" | AI: "+skorAI);}
+
+function jawabAI(){
+var i=document.getElementById("tanya"),asli=i.value.trim();
+var q=" "+asli.toLowerCase().replace(/[?!.,]/g," ")+" ";
+if(!asli)return;
+user(asli);i.value="";
+if(mode=="cocok1"){nama1=asli;mode="cocok2";bot("Oke <b>"+nama1+"</b>, sekarang nama keduanya 👇");return;}
+if(mode=="cocok2"){var pc=persenDari((nama1+asli).toLowerCase());mode="";bot("💞 <b>"+nama1+" ❤️ "+asli+"</b><br>Kecocokan: <b>"+pc+"%</b>");return;}
+if(mode=="hoki"){var ph=persenDari(asli.toLowerCase());mode="";bot("🔮 Nama <b>"+asli+"</b><br>Hoki: <b>"+ph+"%</b>");return;}
+if(mode=="tebak"){var t=parseInt(asli);if(isNaN(t)){bot("Itu bukan angka 😅 Ketik angka 1-100 ya.");return;}percobaan++;
+if(t<angkaRahasia)bot("Kekecilan ⬆️ Coba yang lebih gede dari "+t);
+else if(t>angkaRahasia)bot("Kegedean ⬇️ Coba yang lebih kecil dari "+t);
+else{mode="";bot("🎉 BENER! Angkanya <b>"+angkaRahasia+"</b>, "+percobaan+" kali nebak 🏆");}
+return;}
+if(mode=="suit"){var pilihan=["batu","gunting","kertas"],kamu=q.trim();
+if(pilihan.indexOf(kamu)<0){bot("Pilih: <b>batu</b>, <b>gunting</b>, atau <b>kertas</b> ✂️");return;}
+var aiP=acak(pilihan),hasil=kamu==aiP?"Seri! 🤝":((kamu=="batu"&&aiP=="gunting")||(kamu=="gunting"&&aiP=="kertas")||(kamu=="kertas"&&aiP=="batu"))?"Kamu menang! 🎉":"AI menang! 😎";
+if(hasil.indexOf("Kamu")>=0)skorKamu++;if(hasil.indexOf("AI menang")>=0)skorAI++;
+bot("Kamu: "+kamu+"<br>AI: "+aiP+"<br><b>"+hasil+"</b><br>Skor — Kamu: "+skorKamu+" | AI: "+skorAI);return;}
+
+if(ada(q,[" lagi ","lagi dong","main lagi"])){
+if(topik=="pantun"){pantun();return;}
+if(topik=="gombal"){gombal();return;}
+if(topik=="tebak"){mulaiTebak();return;}
+if(topik=="cocok"){mulaiCocok();return;}
+if(topik=="hoki"){mulaiHoki();return;}
+}
+if(ada(q,["pantun"])){pantun();return;}
+if(ada(q,["gombal","rayu"])){gombal();return;}
+if(ada(q,["cocok","jodoh"])){mulaiCocok();return;}
+if(ada(q,["hoki"])){mulaiHoki();return;}
+if(ada(q,["tebak"])){mulaiTebak();return;}
+if(ada(q,["suit","batu gunting"])){mulaiSuit();return;}
+if(ada(q,["mode terang","terang"])){if(!document.body.classList.contains("terang"))gantiMode();bot("☀️ Mode terang aktif.");return;}
+if(ada(q,["mode gelap","gelap"])){if(document.body.classList.contains("terang"))gantiMode();bot("🌙 Mode gelap aktif.");return;}
+
+var namaSholat=["tahajud","dhuhur","dzuhur","ashar","magrib","maghrib","isya"];
+for(var n=0;n<namaSholat.length;n++)if(q.indexOf(namaSholat[n])>=0){
+var namaAsli=namaSholat[n];
+if(namaAsli=="dzuhur")namaAsli="dhuhur";
+if(namaAsli=="maghrib")namaAsli="magrib";
+jawabSholatSatu(namaAsli);return;
+}
+if(ada(q,["jadwal sholat","sholat jam","sholat berikutnya","waktu sholat"])){
+if(ada(q,["berikutnya","selanjutnya"])&&jadwalSholat.length){var b=berikutnyaSholat();bot("🕌 Sholat berikutnya <b>"+b.nama+"</b> jam <b>"+b.jam+" WIB</b>.");return;}
+tampilJadwalAI();return;
+}
+if(ada(q,["instagram"," ig "])){bot("📸 Instagram <b>@_4liakb4r</b>: <a href='https://www.instagram.com/_4liakb4r'>Follow di sini</a>");return;}
+if(ada(q,["tiktok","tik tok"])){bot("🎵 TikTok <b>@_4liakb4rz</b>: <a href='https://www.tiktok.com/@_4liakb4rz'>Follow di sini</a>");return;}
+if(ada(q,["saluran","channel"])){bot("📢 Salurannya: <a href='https://whatsapp.com/channel/0029Vb7FGqP2UPB9BOq38W1t'>Masuk Saluran WhatsApp</a>");return;}
+if(ada(q,["grup","gb wa"])){bot("💬 Grupnya: <a href='https://chat.whatsapp.com/EQfwRKmN5EuDKH2Nasjkoo?s=cl&p=a&iam=2'>Masuk Grup WhatsApp</a>");return;}
+if(ada(q,["whatsapp"," wa ","nomor","kontak","chat"])){bot("📱 Chat WhatsApp: <a href='https://wa.me/6285196369148'>0851-9636-9148</a>");return;}
+if(ada(q,["siapa","akbar","ganteng"," ag "])){bot("Ini website <b>AKBAR GANTENG</b> 😎 Singkatannya <b>AG</b>.");return;}
+if(ada(q,["jam berapa","sekarang jam"])){var now=sekarangWIB();bot("🕐 Sekarang jam <b>"+jamDariMenit(now.getHours()*60+now.getMinutes())+" WIB</b>.");return;}
+if(ada(q,["halo","hai","hei","assalamualaikum","bang","kak"])){bot("Halo juga! 👋 Mau nanya jadwal sholat, Instagram, TikTok, atau WhatsApp?");return;}
+if(ada(q,["makasih","terima kasih","thanks"])){bot("Sama-sama 😊 Ada lagi yang mau ditanyain?");return;}
+bot("Gue belum nangkep maksudnya 😅<br>Coba tanya: <b>jadwal sholat</b>, <b>Instagram</b>, <b>TikTok</b>, <b>WhatsApp</b>, atau pencet menu di atas.");
+}
+</script>
+</body>
+</html>
